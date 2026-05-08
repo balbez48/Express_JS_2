@@ -13,15 +13,19 @@
     <form action="">
         <div class="input-field">
             <label for="name">Имя работника: </label>
-            <input type="text" id="name">
+            <input type="text" id="name" value="konstantin">
         </div>
         <div class="input-field">
             <label for="second-name">Фамилия работника: </label>
-            <input type="text" id="second-name">
+            <input type="text" id="second-name" value="pigilev">
         </div>
         <div class="input-field">
             <label for="age">Возраст в годах: </label>
-            <input type="text" id="age">
+            <input type="text" id="age" value="20">
+        </div>
+        <div class="input-field">
+            <label for="hero">Считаете себя супергероем?</label>
+            <input type="checkbox" id="hero">
         </div>
         <div class="input-field">
             <label for="salary">Выберите желаемую зарплату: </label>
@@ -53,12 +57,13 @@
                 <th>Имя</th>
                 <th>Фамилия</th>
                 <th>Возраст</th>
+                <th>Герой?</th>
                 <th>Зарплата</th>
                 <th>Позиция</th>
                 <th>Удалить?</th>
             </tr>
         </thead>
-        <tbody>
+        <tbody class="table">
             <!-- сюда помещаем экземпляры класса -->
         </tbody>
     </table>
