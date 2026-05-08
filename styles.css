@@ -1,0 +1,23 @@
+.loadTop {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 500px;
+    height: 30px;
+}
+
+.loadBottom {
+    border-radius: 20px;
+    width: 0%;
+    height: 30px;
+    background-color: red;
+}
+
+.btns {
+    width: 500px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.btns>button {
+    width: 200px;
+}
